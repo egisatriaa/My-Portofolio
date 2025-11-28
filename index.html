@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Egi Satria | Portfolio</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+        <link rel="stylesheet" href="src/output.css" />
+        <script src="src/action.js"></script>
+    </head>
+    <body class="bg-black text-white font-sans">
+        <!-- Header -->
+        <header class="fixed top-0 left-0 w-full bg-black border-b border-purple-500/20 px-4 sm:px-6 lg:px-8 py-4 z-50 transition-transform duration-300 translate-y-0">
+            <div class="lg:px-10">
+                <div class="container mx-auto flex justify-between items-center">
+                    <a href="#home" class="text-xl flex flex-row font-bold text-white gap-2">
+                        My
+                        <p class="text-purple-600">Portofolio</p>
+                    </a>
+
+                    <!-- Desktop Navigation -->
+                    <nav class="hidden md:flex space-x-8 pr-30">
+                        <a href="#home" class="hover:text-purple-400 transition-colors">Home</a>
+                        <a href="#about" class="hover:text-purple-400 transition-colors">About</a>
+                        <a href="#project" class="hover:text-purple-400 transition-colors">Projects</a>
+                        <a href="#contact" class="hover:text-purple-400 transition-colors">Contact</a>
+                    </nav>
+
+                    <!-- Mobile Menu Button -->
+                    <button class="md:hidden text-white focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Mobile-Only Hero Section -->
+        <section class="sm:hidden relative bg-black min-h-[80vh] flex flex-col justify-center px-4 mt-20 pb-20">
+            <!-- Header & Image -->
+            <div class="flex items-start gap-4 mb-6">
+                <!-- Text Content -->
+                <div class="flex-1 space-y-2">
+                    <h1 class="text-2xl font-bold text-white">
+                        Hello Buds
+                        <br />
+                        I am
+                        <span class="text-purple-400">Egi Satria</span>
+                    </h1>
+                    <p class="text-sm text-gray-400">Junior Full Stack Developer</p>
+                    <div class="w-12 h-0.5 bg-gray-400 my-4"></div>
+                </div>
+
+                <!-- Profile Image (Small Box) -->
+                <div class="relative w-20 h-20 rounded-lg overflow-hidden shrink-0 border-2 border-purple-500">
+                    <img src="./hero.jpg" alt="Egi Satria" class="w-full h-full object-cover" />
+                    <!-- Optional: Decorative dot or badge -->
+                    <div class="absolute -top-1 -right-1 w-4 h-4 bg-purple-400 rounded-full"></div>
+                </div>
+            </div>
+
+            <!-- Description -->
+            <p class="text-sm text-gray-300 leading-relaxed mb-8">
+                I'm a passionate full stack developer with 4+ years of experience building end-to-end web applications using JavaScript, Ruby, and React.js. I enjoy crafting clean, responsive user interfaces while also designing robust server-side
+                logic. My goal is to create seamless digital experiences by combining frontend aesthetics with reliable backend architecture.
+            </p>
+
+            <!-- Buttons -->
+            <div class="space-y-4">
+                <a href="#" class="block bg-purple-500 hover:bg-purple-600 text-white px-6 py-3 rounded-lg text-center flex items-center justify-center transition-colors">
+                    <i class="fas fa-download mr-2"></i>
+                    Download CV
+                </a>
+                <a href="#" class="block border border-gray-400 hover:border-purple-400 hover:text-purple-400 text-white px-6 py-3 rounded-lg text-center transition-colors">More</a>
+            </div>
+        </section>
+
+        <!-- Tablet & Desktop Hero Section -->
+        <section id="home" class="hidden sm:block relative bg-black min-h-[85vh] flex items-center pt-12 px-4 mt-10 sm:px-6 lg:px-8 scroll-mt-20">
+            <div class="lg:px-10">
+                <div class="container mx-auto flex flex-col lg:flex-row items-center gap-12">
+                    <!-- Text Content -->
+                    <div class="lg:w-1/2 space-y-6">
+                        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-bold">
+                            Hello Buds
+                            <br />
+                            I am
+                            <span class="text-purple-400">Egi Satria</span>
+                        </h1>
+                        <p class="text-sm sm:text-base text-gray-400">Junior Full Stack Developer</p>
+
+                        <div class="w-12 h-0.5 bg-gray-400 my-6"></div>
+
+                        <p class="text-sm sm:text-base text-gray-300 leading-relaxed">
+                            I'm a passionate full stack developer with 4+ years of experience building end-to-end web applications using JavaScript, Ruby, and React.js. I enjoy crafting clean, responsive user interfaces while also designing robust
+                            server-side logic. My goal is to create seamless digital experiences by combining frontend aesthetics with reliable backend architecture.
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row gap-4 pt-6">
+                            <a href="#" class="bg-purple-500 hover:bg-purple-600 text-white px-6 py-3 rounded-lg flex items-center justify-center transition-colors">
+                                <i class="fas fa-download mr-2"></i>
+                                Download CV
+                            </a>
+                            <a href="#" class="border border-gray-400 hover:border-purple-400 hover:text-purple-400 text-white px-6 py-3 rounded-lg flex items-center justify-center transition-colors">More</a>
+                        </div>
+                    </div>
+
+                    <!-- Image Content -->
+                    <div class="lg:w-1/2 relative">
+                        <img src="./hero.jpg" alt="Egi Satria" class="rounded-lg w-70 h-90 max-w-md mx-auto lg:max-w-full" />
+
+                        <!-- Decorative Elements -->
+                        <div class="absolute -top-8 -right-8 w-24 h-24 bg-purple-500 rounded-full opacity-30"></div>
+                        <div class="absolute top-1/4 -right-4 w-16 h-16 bg-purple-500 rounded-full opacity-20"></div>
+                        <div class="absolute top-1/2 right-8 w-8 h-8 border-2 border-purple-400 rounded-full"></div>
+                        <div class="absolute top-12 right-20 text-purple-400 text-4xl">+</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- What I Offer Section with Carousel -->
+        <section id="about" class="hidden sm:block py-10 px-4 sm:px-6 lg:px-8 bg-black">
+            <div class="container mx-auto text-center">
+                <!-- Header -->
+                <h2 class="text-sm uppercase tracking-wider text-gray-400 mb-2">What I Offer</h2>
+                <h3 class="text-xl sm:text-2xl lg:text-3xl font-bold mb-8">
+                    Builds Scalable Solutions
+                    <br />
+                    That Deliver Real Value
+                </h3>
+
+                <!-- Divider -->
+                <div class="w-24 h-1 bg-purple-500 mx-auto mb-12"></div>
+
+                <!-- Carousel Container -->
+                <div id="servicesCarousel" class="relative overflow-hidden mx-auto w-[840px]">
+                    <!-- Carousel Inner -->
+                    <div id="carouselInner" class="flex transition-transform duration-500 ease-in-out gap-6">
+                        <!-- Slide 1: Frontend + Backend -->
+                        <div class="flex gap-6" data-slide="0">
+                            <!-- Card 1: Frontend -->
+                            <div class="bg-gray-900 rounded-lg p-6 hover:border w-[400px] border-purple-500/30 transition-all group">
+                                <div class="mb-4 flex justify-center">
+                                    <i class="fas fa-laptop-code text-4xl text-purple-400 group-hover:scale-110 transition-transform"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold mb-2">Frontend Development</h4>
+                                <p class="text-sm text-gray-400 leading-relaxed">Crafting pixel-perfect, responsive UIs with React.js, Vue.js, and modern CSS frameworks. I focus on accessibility, performance, and seamless user experience.</p>
+                            </div>
+
+                            <!-- Card 2: Backend -->
+                            <div class="bg-gray-900 rounded-lg p-6 w-[400px] hover:border border-purple-500/30 transition-all group">
+                                <div class="mb-4 flex justify-center">
+                                    <i class="fas fa-server text-4xl text-purple-400 group-hover:scale-110 transition-transform"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold mb-2">Backend Development</h4>
+                                <p class="text-sm text-gray-400 leading-relaxed">Building secure, scalable APIs using Node.js, Ruby on Rails, and PostgreSQL. I design clean architecture to support high traffic and complex business logic.</p>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2: DevOps + UI Design -->
+                        <div class="flex gap-6" data-slide="1">
+                            <!-- Card 3: DevOps -->
+                            <div class="bg-gray-900 rounded-lg p-6 w-[400px] hover:border border-purple-500/30 transition-all group">
+                                <div class="mb-4 flex justify-center">
+                                    <i class="fas fa-cogs text-4xl text-purple-400 group-hover:scale-110 transition-transform"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold mb-2">DevOps & Deployment</h4>
+                                <p class="text-sm text-gray-400 leading-relaxed">Automating CI/CD pipelines, managing cloud infrastructure (AWS, Vercel, Railway), and ensuring applications run smoothly in production environments.</p>
+                            </div>
+
+                            <!-- Card 4: UI Design -->
+                            <div class="bg-gray-900 rounded-lg p-6 w-[400px] hover:border border-purple-500/30 transition-all group">
+                                <div class="mb-4 flex justify-center">
+                                    <i class="fas fa-paint-brush text-4xl text-purple-400 group-hover:scale-110 transition-transform"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold mb-2">UI Design</h4>
+                                <p class="text-sm text-gray-400 leading-relaxed">Designing intuitive, visually appealing interfaces using Figma and Adobe XD. I bridge the gap between user needs and technical implementation.</p>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3: QA + AI Engineer -->
+                        <div class="flex gap-6" data-slide="2">
+                            <!-- Card 5: QA -->
+                            <div class="bg-gray-900 rounded-lg p-6 w-[400px] hover:border border-purple-500/30 transition-all group">
+                                <div class="mb-4 flex justify-center">
+                                    <i class="fas fa-check-circle text-4xl text-purple-400 group-hover:scale-110 transition-transform"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold mb-2">Quality Assurance</h4>
+                                <p class="text-sm text-gray-400 leading-relaxed">Writing automated tests (Jest, Cypress), performing manual testing, and ensuring bug-free releases that meet client requirements.</p>
+                            </div>
+
+                            <!-- Card 6: AI Engineer -->
+                            <div class="bg-gray-900 rounded-lg p-6 w-[400px] hover:border border-purple-500/30 transition-all group">
+                                <div class="mb-4 flex justify-center">
+                                    <i class="fas fa-robot text-4xl text-purple-400 group-hover:scale-110 transition-transform"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold mb-2">AI Engineering</h4>
+                                <p class="text-sm text-gray-400 leading-relaxed">Implementing machine learning models, integrating LLMs (like GPT), and building intelligent features using Python, TensorFlow, and Hugging Face.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <button id="prevBtn" class="absolute left-2 top-1/2 transform -translate-y-1/2 bg-gray-800 text-white p-2 rounded-full hover:bg-purple-500 transition-colors z-10">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button id="nextBtn" class="absolute right-2 top-1/2 transform -translate-y-1/2 bg-gray-800 text-white p-2 rounded-full hover:bg-purple-500 transition-colors z-10">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+
+                    <!-- Dots Navigation -->
+                    <div id="dotsContainer" class="flex justify-center mt-8 space-x-2">
+                        <!-- Generated by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- What I Offer Section - Mobile Carousel -->
+        <section class="sm:hidden py-10 px-4 bg-black">
+            <div class="container mx-auto text-center">
+                <!-- Header -->
+                <h2 class="text-sm uppercase tracking-wider text-gray-400 mb-2">What I Offer</h2>
+                <h3 class="text-xl font-bold mb-8">
+                    Builds Scalable Solutions
+                    <br />
+                    That Deliver Real Value
+                </h3>
+
+                <!-- Divider -->
+                <div class="w-24 h-1 bg-purple-500 mx-auto mb-8"></div>
+
+                <!-- Mobile Carousel Container -->
+                <div id="mobileServicesCarousel" class="relative overflow-hidden">
+                    <!-- Carousel Inner -->
+                    <div id="mobileCarouselInner" class="flex transition-transform duration-500 ease-in-out">
+                        <!-- Card 1: Frontend -->
+                        <div class="w-full shrink-0 px-2">
+                            <div class="bg-gray-900 rounded-lg p-6 hover:border border-purple-500/30 transition-all group">
+                                <div class="mb-4 flex justify-center">
+                                    <i class="fas fa-laptop-code text-4xl text-purple-400 group-hover:scale-110 transition-transform"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold mb-2">Frontend Development</h4>
+                                <p class="text-sm text-gray-400 leading-relaxed">Crafting pixel-perfect, responsive UIs with React.js, Vue.js, and modern CSS frameworks. I focus on accessibility, performance, and seamless user experience.</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: Backend -->
+                        <div class="w-full shrink-0 px-2">
+                            <div class="bg-gray-900 rounded-lg p-6 hover:border border-purple-500/30 transition-all group">
+                                <div class="mb-4 flex justify-center">
+                                    <i class="fas fa-server text-4xl text-purple-400 group-hover:scale-110 transition-transform"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold mb-2">Backend Development</h4>
+                                <p class="text-sm text-gray-400 leading-relaxed">Building secure, scalable APIs using Node.js, Ruby on Rails, and PostgreSQL. I design clean architecture to support high traffic and complex business logic.</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 3: DevOps -->
+                        <div class="w-full shrink-0 px-2">
+                            <div class="bg-gray-900 rounded-lg p-6 hover:border border-purple-500/30 transition-all group">
+                                <div class="mb-4 flex justify-center">
+                                    <i class="fas fa-cogs text-4xl text-purple-400 group-hover:scale-110 transition-transform"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold mb-2">DevOps & Deployment</h4>
+                                <p class="text-sm text-gray-400 leading-relaxed">Automating CI/CD pipelines, managing cloud infrastructure (AWS, Vercel, Railway), and ensuring applications run smoothly in production environments.</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 4: UI Design -->
+                        <div class="w-full shrink-0 px-2">
+                            <div class="bg-gray-900 rounded-lg p-6 hover:border border-purple-500/30 transition-all group">
+                                <div class="mb-4 flex justify-center">
+                                    <i class="fas fa-paint-brush text-4xl text-purple-400 group-hover:scale-110 transition-transform"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold mb-2">UI Design</h4>
+                                <p class="text-sm text-gray-400 leading-relaxed">Designing intuitive, visually appealing interfaces using Figma and Adobe XD. I bridge the gap between user needs and technical implementation.</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 5: QA -->
+                        <div class="w-full shrink-0 px-2">
+                            <div class="bg-gray-900 rounded-lg p-6 hover:border border-purple-500/30 transition-all group">
+                                <div class="mb-4 flex justify-center">
+                                    <i class="fas fa-check-circle text-4xl text-purple-400 group-hover:scale-110 transition-transform"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold mb-2">Quality Assurance</h4>
+                                <p class="text-sm text-gray-400 leading-relaxed">Writing automated tests (Jest, Cypress), performing manual testing, and ensuring bug-free releases that meet client requirements.</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 6: AI Engineer -->
+                        <div class="w-full shrink-0 px-2">
+                            <div class="bg-gray-900 rounded-lg p-6 hover:border border-purple-500/30 transition-all group">
+                                <div class="mb-4 flex justify-center">
+                                    <i class="fas fa-robot text-4xl text-purple-400 group-hover:scale-110 transition-transform"></i>
+                                </div>
+                                <h4 class="text-lg font-semibold mb-2">AI Engineering</h4>
+                                <p class="text-sm text-gray-400 leading-relaxed">Implementing machine learning models, integrating LLMs (like GPT), and building intelligent features using Python, TensorFlow, and Hugging Face.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <button id="mobilePrevBtn" class="absolute left-2 top-1/2 transform -translate-y-1/2 bg-gray-800 text-white p-2 rounded-full hover:bg-purple-500 transition-colors z-10">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button id="mobileNextBtn" class="absolute right-2 top-1/2 transform -translate-y-1/2 bg-gray-800 text-white p-2 rounded-full hover:bg-purple-500 transition-colors z-10">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+
+                    <!-- Dots Navigation -->
+                    <div id="mobileDotsContainer" class="flex justify-center mt-8 space-x-2">
+                        <!-- Generated by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="pt-30 pb-10 px-4 sm:px-6 lg:px-8 bg-black">
+            <div class="lg:px-10">
+                <div class="container mx-auto text-center">
+                    <h2 class="text-sm uppercase tracking-wider text-gray-400 mb-2">My Journey So Far</h2>
+                    <h3 class="text-xl sm:text-2xl lg:text-3xl font-bold mb-8">Numbers That Define My Growth</h3>
+
+                    <!-- Divider -->
+                    <div class="w-24 h-1 bg-purple-500 mx-auto mb-12"></div>
+
+                    <!-- Stats Cards -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-6">
+                        <!-- Card 1: Client Projects Done -->
+                        <div class="hover:text-white hover:font-bold">
+                            <div class="bg-gray-900 border border-white/20 rounded-lg p-6 hover:bg-purple-500 hover:scale-105 transition-all duration-300">
+                                <div class="text-4xl font-bold mb-2">2</div>
+                                <div class="text-xs">Client Projects Done</div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: Completed Projects -->
+                        <div class="hover:text-white hover:font-bold">
+                            <div class="bg-gray-900 border border-white/20 rounded-lg p-6 hover:bg-purple-500 hover:border-white/40 hover:scale-105 transition-all duration-300">
+                                <div class="text-4xl font-bold mb-2">20+</div>
+                                <div class="text-xs">Completed Projects</div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3: Rating -->
+                        <div class="hover:text-white hover:font-bold">
+                            <div class="bg-gray-900 border border-white/20 rounded-lg p-6 hover:bg-purple-500 hover:border-white/40 hover:scale-105 transition-all duration-300">
+                                <div class="text-4xl font-bold mb-2">4.9</div>
+                                <div class="text-xs">Self Rating</div>
+                            </div>
+                        </div>
+
+                        <!-- Card 4: Years of Experience -->
+                        <div class="hover:text-white hover:font-bold">
+                            <div class="bg-gray-900 border border-white/20 rounded-lg p-6 hover:bg-purple-500 hover:border-white/40 hover:scale-105 transition-all duration-300">
+                                <div class="text-4xl font-bold mb-2">4+</div>
+                                <div class="text-xs">Years of Experience</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Projects Section -->
+        <section id="project" class="py-10 sm:mt-20 px-4 sm:px-6 lg:px-8 bg-black">
+            <div class="lg:px-20">
+                <div class="container mx-auto">
+                    <h2 class="text-sm uppercase tracking-wider text-gray-400 mb-2 text-center">Latest Project</h2>
+                    <h3 class="text-xl sm:text-2xl lg:text-3xl font-bold mb-8 text-center">My Recent Work</h3>
+
+                    <!-- Divider -->
+                    <div class="w-24 h-1 bg-purple-500 mx-auto mb-12"></div>
+
+                    <!-- Projects List -->
+                    <div class="space-y-6">
+                        <!-- Project 1 -->
+                        <div class="bg-gray-900 rounded-lg p-4 hover:scale-105 transition-transform duration-300">
+                            <!-- Mobile & Tablet: Image on top -->
+                            <div class="sm:hidden mb-4">
+                                <img src="assets/project/proyek1.png" alt="Market Website" class="w-full h-40 object-fill rounded-md" />
+                            </div>
+
+                            <!-- Desktop: Flex layout -->
+                            <div class="hidden sm:flex items-center gap-4">
+                                <img src="assets/project/proyek1.png" alt="Market Website" class="w-60 h-30 object-fill rounded-md" />
+                                <div class="grow">
+                                    <h4 class="text-lg font-semibold">Market Website</h4>
+                                    <p class="text-sm text-gray-400 max-w-[500px]">Web e-commerce modern untuk toko bahan pangan dengan fokus pada pengalaman pengguna intuitif, navigasi cepat, dan fungsi keranjang belanja real-time.</p>
+                                </div>
+                                <div class="flex flex-col gap-2 text-center">
+                                    <a href="https://github.com/egisatriaa/My-Market" target="_blank" class="bg-purple-500 hover:bg-purple-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 hover:scale-105">
+                                        View Details
+                                    </a>
+                                    <a href="https://mymarkett.netlify.app/" target="_blank" class="border border-gray-400 hover:bg-purple-900 text-white px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 hover:scale-105">
+                                        Preview Website
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Mobile & Tablet: Text and Buttons below image -->
+                            <div class="sm:hidden">
+                                <h4 class="text-lg font-semibold mb-2">Market Website</h4>
+                                <p class="text-sm text-gray-400 mb-4">Web e-commerce modern untuk toko bahan pangan dengan fokus pada pengalaman pengguna intuitif, navigasi cepat, dan fungsi keranjang belanja real-time.</p>
+                                <div class="flex flex-col gap-2 text-center">
+                                    <a href="https://github.com/egisatriaa/My-Market" target="_blank" class="bg-purple-500 hover:bg-purple-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 hover:scale-105">
+                                        View Details
+                                    </a>
+                                    <a href="https://mymarkett.netlify.app/" target="_blank" class="border border-gray-400 hover:bg-purple-900 text-white px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 hover:scale-105">
+                                        Preview Website
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Project 2 -->
+                        <div class="bg-gray-900 rounded-lg p-4 hover:scale-105 transition-transform duration-300">
+                            <!-- Mobile & Tablet: Image on top -->
+                            <div class="sm:hidden mb-4">
+                                <img src="assets/project/proyek2.png" alt="Fusen Website" class="w-full h-40 object-fill rounded-md" />
+                            </div>
+
+                            <!-- Desktop: Flex layout -->
+                            <div class="hidden sm:flex items-center gap-4">
+                                <img src="assets/project/proyek2.png" alt="Fusen Website" class="w-60 h-30 object-fill rounded-md" />
+                                <div class="grow">
+                                    <h4 class="text-lg font-semibold">Fusen Website</h4>
+                                    <p class="text-sm text-gray-400 max-w-[500px]">
+                                        Website katalog modern untuk layanan bisnis dalam menemukan dan memilih berbagai jenis kemasan secara efisien untuk mendukung kebutuhan branding. Dibangun dengan HTML, Tailwind CSS, dan Vanilla JavaScript.
+                                    </p>
+                                </div>
+                                <div class="flex flex-col gap-2 text-center">
+                                    <a href="https://github.com/egisatriaa/FUSEN-Website" target="_blank" class="bg-purple-500 hover:bg-purple-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 hover:scale-105">
+                                        View Details
+                                    </a>
+                                    <a
+                                        href="https://egisatriaa.github.io/FUSEN-Website/"
+                                        target="_blank"
+                                        class="border border-gray-400 hover:bg-purple-900 text-white px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 hover:scale-105"
+                                    >
+                                        Preview Website
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Mobile & Tablet: Text and Buttons below image -->
+                            <div class="sm:hidden">
+                                <h4 class="text-lg font-semibold mb-2">Fusen Website</h4>
+                                <p class="text-sm text-gray-400 mb-4">
+                                    Website katalog modern untuk layanan bisnis dalam menemukan dan memilih berbagai jenis kemasan secara efisien untuk mendukung kebutuhan branding. Dibangun dengan HTML, Tailwind CSS, dan Vanilla JavaScript.
+                                </p>
+                                <div class="flex flex-col gap-2 text-center">
+                                    <a href="https://github.com/egisatriaa/FUSEN-Website" target="_blank" class="bg-purple-500 hover:bg-purple-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 hover:scale-105">
+                                        View Details
+                                    </a>
+                                    <a
+                                        href="https://egisatriaa.github.io/FUSEN-Website/"
+                                        target="_blank"
+                                        class="border border-gray-400 hover:bg-purple-900 text-white px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 hover:scale-105"
+                                    >
+                                        Preview Website
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Project 3 -->
+                        <div class="bg-gray-900 rounded-lg p-4 hover:scale-105 transition-transform duration-300">
+                            <!-- Mobile & Tablet: Image on top -->
+                            <div class="sm:hidden mb-4">
+                                <img src="assets/project/proyek3.png" alt="Streaming Website" class="w-full h-40 object-fill rounded-md" />
+                            </div>
+
+                            <!-- Desktop: Flex layout -->
+                            <div class="hidden sm:flex items-center gap-4">
+                                <img src="assets/project/proyek3.png" alt="Streaming Website" class="w-60 h-30 object-fill rounded-md" />
+                                <div class="grow">
+                                    <h4 class="text-lg font-semibold">Streaming Website</h4>
+                                    <p class="text-sm text-gray-400 max-w-[500px]">
+                                        Website streaming modern yang menghadirkan pengalaman menonton yang cepat, intuitif, dan responsif. DiNetflix menawarkan navigasi mudah, tampilan konten yang rapi, serta fitur pemutaran yang nyaman untuk
+                                        pengguna.
+                                    </p>
+                                </div>
+                                <div class="flex flex-col gap-2 text-center">
+                                    <a href="https://github.com/egisatriaa/Dinetflix" target="_blank" class="bg-purple-500 hover:bg-purple-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 hover:scale-105">
+                                        View Details
+                                    </a>
+                                    <a
+                                        href="https://egisatriaa.github.io/Dinetflix/index.html"
+                                        target="_blank"
+                                        class="border border-gray-400 hover:bg-purple-900 text-white px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 hover:scale-105"
+                                    >
+                                        Preview Website
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Mobile & Tablet: Text and Buttons below image -->
+                            <div class="sm:hidden">
+                                <h4 class="text-lg font-semibold mb-2">Streaming Website</h4>
+                                <p class="text-sm text-gray-400 mb-4">
+                                    Website streaming modern yang menghadirkan pengalaman menonton yang cepat, intuitif, dan responsif. DiNetflix menawarkan navigasi mudah, tampilan konten yang rapi, serta fitur pemutaran yang nyaman untuk pengguna.
+                                </p>
+                                <div class="flex flex-col gap-2 text-center">
+                                    <a href="https://github.com/egisatriaa/Dinetflix" target="_blank" class="bg-purple-500 hover:bg-purple-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 hover:scale-105">
+                                        View Details
+                                    </a>
+                                    <a
+                                        href="https://egisatriaa.github.io/Dinetflix/index.html"
+                                        target="_blank"
+                                        class="border border-gray-400 hover:bg-purple-900 text-white px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 hover:scale-105"
+                                    >
+                                        Preview Website
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Call to Action -->
+                    <div class="mt-12 bg-gray-900 rounded-lg p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <div>
+                            <h4 class="text-lg font-semibold">Have any project in mind?</h4>
+                            <p class="text-sm text-gray-400">I'm available for freelancing or full-time opportunities.</p>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="https://github.com/egisatriaa?tab=repositories" target="_blank" class="border border-gray-400 hover:border-purple-400 hover:text-purple-400 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors">
+                                More Projects
+                            </a>
+                            <a href="mailto:egisatria@example.com" class="bg-purple-500 hover:bg-purple-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors">
+                                <i class="fas fa-envelope mr-2"></i>
+                                Email Me
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Hire Me Section -->
+        <section class="py-16 px-4 sm:px-6 lg:px-8 bg-black">
+            <div class="lg:px-20">
+                <div class="container mx-auto text-center">
+                    <h2 class="text-sm uppercase tracking-wider text-gray-400 mb-2">Why Hire Me</h2>
+                    <h3 class="text-xl sm:text-2xl lg:text-3xl font-bold mb-8">What Sets Me Apart</h3>
+
+                    <!-- Divider -->
+                    <div class="w-24 h-1 bg-purple-500 mx-auto mb-12"></div>
+
+                    <!-- Features Grid -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-6">
+                        <!-- Feature 1: Workaholic -->
+                        <div class="flex flex-col items-center p-6 hover:scale-105 transition-all duration-300 bg-linear-to-br from-[#632673] to-black/80 via-[#270b2d] rounded-xl">
+                            <div class="w-20 h-20 bg-gray-900 rounded-full flex items-center justify-center border border-purple-500/30 mb-4 hover:bg-purple-500/10">
+                                <i class="fas fa-clock text-2xl text-purple-400"></i>
+                            </div>
+                            <h4 class="text-lg font-semibold mb-2">Workaholic</h4>
+                            <p class="text-xs text-gray-400 text-left">Saya punya semangat tinggi untuk menyelesaikan proyek, bahkan di bawah tekanan. Saya tidak takut kerja lembur jika diperlukan untuk memenuhi deadline.</p>
+                        </div>
+
+                        <!-- Feature 2: Communicative -->
+                        <div class="flex flex-col items-center p-6 hover:scale-105 transition-all duration-300 bg-linear-to-tr from-[black] to-[#632673] rounded-xl">
+                            <div class="w-20 h-20 bg-gray-900 rounded-full flex items-center justify-center border border-purple-500/30 mb-4 hover:bg-purple-500/10">
+                                <i class="fas fa-comments text-2xl text-purple-400"></i>
+                            </div>
+                            <h4 class="text-lg font-semibold mb-2">Communicative</h4>
+                            <p class="text-xs text-gray-400 text-left">Saya bisa bekerja dalam tim dan komunikasi saya jelas — baik dalam meeting maupun dokumentasi kode. Saya percaya komunikasi adalah kunci sukses proyek.</p>
+                        </div>
+
+                        <!-- Feature 3: Cooperative -->
+                        <div class="flex flex-col items-center p-6 hover:scale-105 transition-all duration-300 bg-linear-to-br from-[#632673] to-black/80 rounded-xl">
+                            <div class="w-20 h-20 bg-gray-900 rounded-full flex items-center justify-center border border-purple-500/30 mb-4 hover:bg-purple-500/10">
+                                <i class="fas fa-users text-2xl text-purple-400"></i>
+                            </div>
+                            <h4 class="text-lg font-semibold mb-2">Cooperative</h4>
+                            <p class="text-xs text-gray-400 text-left">Saya senang bekerja sama, membantu rekan tim, dan belajar dari orang lain. Saya percaya tim yang solid menghasilkan produk yang luar biasa.</p>
+                        </div>
+
+                        <!-- Feature 4: Perfectionist -->
+                        <div class="flex flex-col items-center p-6 hover:scale-105 transition-all duration-300 bg-linear-to-tr from-[black] to-[#632673] rounded-xl">
+                            <div class="w-20 h-20 bg-gray-900 rounded-full flex items-center justify-center border border-purple-500/30 mb-4 hover:bg-purple-500/10">
+                                <i class="fas fa-check-circle text-2xl text-purple-400"></i>
+                            </div>
+                            <h4 class="text-lg font-semibold mb-2">Perfectionist</h4>
+                            <p class="text-xs text-gray-400 text-left">Saya tidak puas dengan “cukup bagus”. Saya selalu mengecek ulang kode, UX, dan performa — sampai hasilnya benar-benar rapi dan profesional.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tools & Skills Section -->
+        <section class="py-16 px-4 sm:px-6 lg:px-8 bg-black">
+            <div class="container mx-auto text-center">
+                <h2 class="text-sm uppercase tracking-wider text-gray-400 mb-2">Tools & Skills</h2>
+                <h3 class="text-xl sm:text-2xl lg:text-3xl font-bold mb-8">Technologies I Work With</h3>
+
+                <!-- Divider -->
+                <div class="w-24 h-1 bg-purple-500 mx-auto mb-12"></div>
+
+                <!-- Skills Carousel -->
+                <div class="lg:px-20">
+                    <div id="skillsCarousel" class="relative overflow-hidden mx-auto w-full max-w-6xl h-32">
+                        <div id="skillsInner" class="absolute top-0 left-0 flex gap-8">
+                            <!-- Generated by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer id="contact" class="py-8 sm:py-12 px-4 sm:px-6 lg:px-8 bg-[#0f0f0f] text-white">
+            <div class="lg:px-8">
+                <div class="max-w-5xl mx-auto flex flex-col lg:flex-row gap-8 items-center">
+                    <!-- Left Column: Contact Info -->
+                    <div class="w-full lg:w-1/2">
+                        <div class="sm:flex sm:items-center">
+                            <h3 class="text-lg sm:text-xl font-bold mb-3 text-center sm:text-left">Get in Touch</h3>
+                        </div>
+                        <p class="text-xs text-gray-400 mb-4">For business and partnership inquiry please contact me below!</p>
+
+                        <div class="space-y-3">
+                            <!-- Phone -->
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-phone-alt text-purple-400 text-sm"></i>
+                                <div>
+                                    <div class="text-xs text-gray-400">Phone</div>
+                                    <div class="text-xs">0831-4454-4243</div>
+                                </div>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-envelope text-purple-400 text-sm"></i>
+                                <div>
+                                    <div class="text-xs text-gray-400">Email</div>
+                                    <div class="text-xs">egi.satriadyw@gmail.com</div>
+                                </div>
+                            </div>
+
+                            <!-- Address -->
+                            <div class="flex items-center gap-3">
+                                <i class="fas fa-map-marker-alt text-purple-400 text-sm"></i>
+                                <div>
+                                    <div class="text-xs text-gray-400">Address</div>
+                                    <div class="text-xs">Cilame, Kab. Bandung Barat, Jawa Barat</div>
+                                </div>
+                            </div>
+
+                            <!-- Right: Social Icons -->
+                            <div class="flex items-center space-x-4">
+                                <span class="text-xs text-gray-400 hidden sm:inline">Find Me On</span>
+                                <a href="#" class="text-purple-400 hover:text-purple-300 text-lg"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="text-purple-400 hover:text-purple-300 text-lg"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="text-purple-400 hover:text-purple-300 text-lg"><i class="fab fa-whatsapp"></i></a>
+                                <a href="#" class="text-purple-400 hover:text-purple-300 text-lg"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Hero Footer Image -->
+                    <div class="hidden lg:flex lg:w-1/2 lg:items-end lg:justify-end">
+                        <img src="assets/hero-footer.png" alt="Footer Illustration" class="w-56 max-w-xs rounded-lg" />
+                    </div>
+                </div>
+
+                <!-- Social Media Links (Bottom of Footer) -->
+                <div class="mt-8 sm:mt-12 flex flex-col sm:flex-row sm:justify-between items-center border-t border-gray-800 pt-6">
+                    <!-- Left: Text -->
+                    <span class="text-xs text-gray-500 mb-4 sm:mb-0">© 2025 Egi Satria. All rights reserved.</span>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
